@@ -2,26 +2,26 @@
 class Enocone < Formula
   desc "Business flows as Markdown: reviewed by people, run as end-to-end tests, written with AI"
   homepage "https://enoc.one"
-  version "0.2.14"
+  version "0.2.15"
   license any_of: ["MIT", "Apache-2.0"]
 
   # Each archive holds the binary and the Playwright driver it runs browsers
   # with (playwright-driver/, beside the binary). macOS on Intel isn't built.
   on_macos do
     on_arm do
-      url "https://github.com/driftwerk/enocone/releases/download/v0.2.14/enocone-aarch64-apple-darwin.tar.gz"
-      sha256 "2e5c629f72ab07d587b5f7095f4a7a86b9cea123a7566bbecb0ff1c1901a4e94"
+      url "https://github.com/driftwerk/enocone/releases/download/v0.2.15/enocone-aarch64-apple-darwin.tar.gz"
+      sha256 "bab6438532f097947e28dc8a1a922da49da3426045a1258a5836ad996654742c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/driftwerk/enocone/releases/download/v0.2.14/enocone-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2aff3ee174131292f2b584761d303f277582776add222bd9dcdfc8d157e64728"
+      url "https://github.com/driftwerk/enocone/releases/download/v0.2.15/enocone-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3bfe7a38fd51adb502c1524a6851ea508ac7f984a27a529ec9cf2e9e1c05552d"
     end
     on_arm do
-      url "https://github.com/driftwerk/enocone/releases/download/v0.2.14/enocone-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "813a802318cb935a73329cb9a79aad359b04f0c3c561fcb0b9c75988244cae13"
+      url "https://github.com/driftwerk/enocone/releases/download/v0.2.15/enocone-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "16fcab2dd1ff10be3acf49cfed08db222ca56698083ad94a307a243ff3648528"
     end
   end
 
