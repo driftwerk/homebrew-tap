@@ -1,7 +1,7 @@
 class WorkforceLocalMcp < Formula
   desc "Local MCP server giving Claude Code a code graph, memory, and adapter tools"
   homepage "https://github.com/driftwerk/homebrew-tap"
-  version "0.1.8"
+  version "0.1.9"
   license "MIT"
 
   # Platform coverage:
@@ -14,14 +14,14 @@ class WorkforceLocalMcp < Formula
   on_macos do
     on_arm do
       url "https://github.com/driftwerk/homebrew-tap/releases/download/local-mcp-v#{version}/workforce-local-mcp-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "271447e875090ff896864bf96787ab7d0d2dda51d9083643d1c8bc5af043b228"
+      sha256 "9fc32eaab7888655cbff7c0b1e21e78fed83f48d9f53d7fac6354d7a2eb27ec5"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/driftwerk/homebrew-tap/releases/download/local-mcp-v#{version}/workforce-local-mcp-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "277e5dfe8fdc54f452beb008ea7d044c8bdb04f682e88a492fc8930808fa2fa3"
+      sha256 "35515b06d05e41ddb8bc75816b0acd623910d0f24fe435f8b02176bdf807050f"
     end
   end
 
